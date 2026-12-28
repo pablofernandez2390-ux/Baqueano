@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Baqueano</title>
+<meta name="theme-color" content="#17324d">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header>
+  <form id="barra" role="search">
+    <div id="campo">
+      <span id="candado" aria-hidden="true"></span>
+      <input id="dir" type="text" inputmode="url" enterkeyhint="go" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Buscar o escribir una dirección" aria-label="Buscar o escribir una dirección">
+      <button type="button" id="bLimpiar" class="ic" aria-label="Borrar lo escrito" hidden></button>
+    </div>
+    <button type="button" id="bRecargar" class="ic" aria-label="Recargar"></button>
+    <button type="button" id="bModo" class="ic" aria-pressed="false"></button>
+    <button type="button" id="bCancelar" class="txt" hidden>Cancelar</button>
+  </form>
+  <form id="hallar" hidden>
+    <input id="hTexto" type="text" enterkeyhint="search" autocomplete="off" placeholder="Buscar en la página" aria-label="Buscar en la página">
+    <output id="hCuenta" aria-live="polite"></output>
+    <button type="button" id="hAnt" class="ic" aria-label="Coincidencia anterior"></button>
+    <button type="submit" id="hSig" class="ic" aria-label="Coincidencia siguiente"></button>
+    <button type="button" id="hFin" class="ic" aria-label="Cerrar la búsqueda"></button>
+  </form>
+  <div id="progreso"><i></i></div>
+</header>
+<main id="hueco" tabindex="-1"></main>
+<section id="menu" aria-label="Más opciones" hidden></section>
+<nav id="nav" aria-label="Controles del navegador"></nav>
+<dialog id="dlg"></dialog>
+<script src="nav.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

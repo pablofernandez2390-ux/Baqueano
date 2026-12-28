@@ -1,0 +1,10 @@
+{
+  "appId": "uy.baqueano.app",
+  "appName": "Baqueano",
+  "webDir": "www",
+  "plugins": {
+    "SystemBars": {
+      "style": "DARK"
+    }
+  }
+}
